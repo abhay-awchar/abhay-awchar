@@ -1,22 +1,25 @@
 # 👋 Hi, I'm Abhay Awchar
 
-### 💻 BCA Graduate | Python & Django Developer | Aspiring Software Developer
+### 💻 BCA Graduate | Python Developer | Aspiring Software Developer
 
-I'm a passionate developer interested in building practical applications and solving real-world problems through programming.
+I'm a passionate Python developer interested in building practical applications and solving real-world problems through programming.
 
-I enjoy learning new technologies, writing clean code, and developing responsive, user-friendly web applications. Currently, I'm focusing on improving my **Python, Django, Backend Development, SQL, and Web Development** skills.
+I have knowledge of **Python, Django, HTML, CSS, JavaScript, Bootstrap, and MySQL**. I enjoy developing responsive websites, backend applications, and database-driven projects.
+
+Currently, I'm focusing on improving my Python programming, backend development, and software development skills.
 
 ---
 
 ## 🚀 About Me
 
 - 🎓 BCA Graduate
-- 💻 Aspiring Python Backend Developer
-- 🐍 Interested in Python and Django Development
-- 🌐 Knowledge of HTML, CSS, JavaScript and Bootstrap
-- 🗄️ Working with MySQL and SQL databases
+- 🐍 Python Developer
+- 💻 Aspiring Software Developer
+- 🌐 Interested in Web Development and Backend Development
+- 🗄️ Knowledge of MySQL and SQL
+- ⚙️ Learning Django and FastAPI
 - 🛠️ Enjoy building real-world projects
-- 🌱 Always learning new technologies and improving my coding skills
+- 🌱 Always learning new technologies
 - 🎯 Looking for opportunities to learn, contribute and grow as a developer
 
 ---
@@ -58,7 +61,7 @@ A Django-based web application designed to manage banking operations.
 - 💸 Withdrawal Management
 - 🔄 Account Operations
 - 🗄️ MySQL Database Integration
-- 🌐 Web-Based User Interface
+- 🌐 User-Friendly Interface
 
 **Technologies:** `Python` `Django` `MySQL` `HTML` `CSS`
 
@@ -93,8 +96,14 @@ A FastAPI-based application for calculating product invoices with discount manag
 
 ## 🌐 Connect With Me
 
-- 💻 **GitHub:** [abhay-awchar](https://github.com/abhay-awchar)
-- 💼 **LinkedIn:**[abhay-awchar](www.linkedin.com/in/abhay-awchar)
+<p align="left">
+  <a href="https://www.linkedin.com/in/abhay-awchar/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/abhay-awchar" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
 ---
 
