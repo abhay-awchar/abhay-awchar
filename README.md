@@ -4,7 +4,7 @@
 
 I'm a passionate developer interested in building practical applications and solving real-world problems through programming.
 
-I enjoy learning new technologies, writing clean code, and developing responsive, user-friendly web applications. Currently, I'm focusing on improving my **Python, Django, Backend Development, SQL, and Data Analytics** skills.
+I enjoy learning new technologies, writing clean code, and developing responsive, user-friendly web applications. Currently, I'm focusing on improving my **Python, Django, Backend Development, SQL, and Web Development** skills.
 
 ---
 
@@ -15,7 +15,6 @@ I enjoy learning new technologies, writing clean code, and developing responsive
 - 🐍 Interested in Python and Django Development
 - 🌐 Knowledge of HTML, CSS, JavaScript and Bootstrap
 - 🗄️ Working with MySQL and SQL databases
-- 📊 Interested in Data Analytics and Data Visualization
 - 🛠️ Enjoy building real-world projects
 - 🌱 Always learning new technologies and improving my coding skills
 - 🎯 Looking for opportunities to learn, contribute and grow as a developer
@@ -38,12 +37,6 @@ I enjoy learning new technologies, writing clean code, and developing responsive
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=databricks&logoColor=white)
-
-### 📊 Data Analytics
-
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
 ### 🔧 Tools & Technologies
 
@@ -101,7 +94,7 @@ A FastAPI-based application for calculating product invoices with discount manag
 ## 🌐 Connect With Me
 
 - 💻 **GitHub:** [abhay-awchar](https://github.com/abhay-awchar)
-- 💼 **LinkedIn:** Add your LinkedIn profile URL here.
+- 💼 **LinkedIn:**[abhay-awchar](www.linkedin.com/in/abhay-awchar)
 
 ---
 
